@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Online Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #2196f3;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #0d47a1;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      width: 90%;
+      margin: 20px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .price {
+      color: #e91e63;
+      font-size: 1.2em;
+      margin: 10px 0;
+    }
+    button {
+      background: #2196f3;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0d47a1;
+    }
+    footer {
+      background: #2196f3;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🛍 Simple Online Store</h1>
+    <p>Buy your favorite products easily</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Cart</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <img src="C:\Users\Marut\OneDrive\Pictures\Screenshots\Screenshot 2025-09-08 112646.png" alt="Shoes">
+      <h2>Stylish Shoes</h2>
+      <p class="price">$49.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\Marut\OneDrive\Pictures\Screenshots\Screenshot 2025-09-08 113136.png" alt="Watch">
+      <h2>Luxury Watch</h2>
+      <p class="price">$199.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\Marut\Downloads\th.jpg" alt="T-shirt">
+      <h2>Casual T-shirt</h2>
+      <p class="price">$19.99</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\Marut\OneDrive\Pictures\Screenshots\Screenshot 2025-09-08 113535.png" alt="Laptop">
+      <h2>Modern Laptop</h2>
+      <p class="price">$999.99</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Simple Online Store | Designed by You</p>
+  </footer>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="cart.html">Cart</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+
+
+</body>
+</html>
